@@ -1,0 +1,22 @@
+# Permissions and privacy
+
+PaperSky Live works offline with its built-in art. Android's live wallpaper picker applies the wallpaper. You can use the scenes, clock, weather effects and Pip inside the wallpaper without root, Accessibility or permission to draw over other apps.
+
+| When you choose | What happens |
+| --- | --- |
+| A photo | Android lets you pick a picture. The app keeps the imported image on your device. |
+| A city | Your search goes to Open-Meteo. The app saves the chosen place and recent conditions locally. |
+| Current location | Android can share an approximate location for a one-time fix. A city search works without location permission. |
+| Live weather | PaperSky requests weather for the selected coordinates from Open-Meteo. Nearby US observations may use the National Weather Service. Turn off live weather for manual effects. |
+| Roaming Pip | Android's display-over-other-apps permission lets Pip appear outside the wallpaper. A foreground service runs during roaming and can show a notification with controls. |
+| Screen reactions | The optional **PaperSky Pip** Accessibility service uses launcher positions, control information, taps, scrolling and window edges locally. Disable it in Android Accessibility settings at any time. |
+
+**For advanced users** — An optional keyboard-edge fallback on rooted phones and an optional One UI Home integration are separate from the wallpaper. Leave both off on a regular Android phone. Restrictions set by Android or your device administrator may limit optional features.
+
+## Data sources
+
+Weather data from [Open-Meteo](https://open-meteo.com/) and place names from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Additional US observations from [NOAA / National Weather Service](https://www.weather.gov/). PaperSky translates observations into illustrated effects, so conditions can differ from what you see outdoors.
+
+## Reporting problems
+
+When filing a [public issue](https://github.com/TrevorWouldnt/PaperSky/issues/new), include your Android version, phone model, scene name and steps to reproduce. Remove personal information and exact locations from screenshots and logs.
