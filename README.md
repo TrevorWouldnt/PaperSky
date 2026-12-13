@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/assets/cover.png" width="100%" alt="PaperSky Live · Animated Android wallpapers with local weather, a layered clock and Pip">
+  <a href="https://trevorwouldnt.github.io/PaperSky/"><img src="docs/assets/cover.png" width="100%" alt="PaperSky Live · Animated Android wallpapers with local weather, a layered clock and Pip"></a>
 </p>
 <p align="center">
   <a href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk"><img src="docs/assets/get.svg" width="280" alt="Download the PaperSky Live 2.17.0 Android APK"></a>
 </p>
 <p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 15.1 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
 <p align="center">
-  <a href="docs/assets/tour.mp4">Watch the 20-second tour</a> &nbsp; · &nbsp;
+  <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
   <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.17.0">Release notes</a> &nbsp; · &nbsp;
   <a href="guide/permissions.md">Privacy</a> &nbsp; · &nbsp;
   <a href="#enjoying-papersky">Support</a>
@@ -16,7 +16,7 @@
 
 ## Pick a world
 
-Tap any preview to watch it move. The clips come from the Android renderer. Each picture below shows the same app with a different wallpaper.
+Tap a preview to open its video or [browse all ten on the site](https://trevorwouldnt.github.io/PaperSky/#scenes). The clips come from the Android renderer. Each picture below shows the same app with a different wallpaper.
 
 <p align="center">
   <a href="docs/assets/scenes/0.mp4"><img width="19%" alt="Mountain valley and steam train" src="docs/assets/scenes/0.webp"></a>
@@ -34,7 +34,7 @@ Tap any preview to watch it move. The clips come from the Android renderer. Each
 - **Choose each orientation.** Turn on **Scenes → Mix portrait & landscape** to pair a snowy summit with a beach at sunset. Pick several favorites for automatic rotation.
 - **Direct the action.** Choose from 40 activities. Keep the gondola running, hide the skiers, or watch a pod of dolphins surface near the lighthouse.
 - **Give the clock depth.** Tilt your phone to shift the foreground. Set the time behind the skyline and keep seconds in view.
-- **Follow the weather.** Pick a city to follow the light and local conditions. For mist any time, try **Motion & atmosphere → Animation settings → Valley fog → Rolling**. [Compare six weather conditions](docs/assets/weather.mp4).
+- **Follow the weather.** Pick a city to follow the light and local conditions. For mist any time, try **Motion & atmosphere → Animation settings → Valley fog → Rolling**. [Compare weather conditions](https://trevorwouldnt.github.io/PaperSky/#weather).
 
 ## Meet Pip
 
