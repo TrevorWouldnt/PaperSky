@@ -44,6 +44,10 @@ const rail = $('#rail')
 function show(src,title,caption='',poster=''){
   $('#filmTitle').textContent = title
   $('#caption').textContent = caption
+  const share = $('#cinema [data-share]')
+  const file = new URL(src, location.href).pathname.split('/').pop().replace('.mp4','')
+  share.dataset.share = '?watch='+encodeURIComponent(file)
+  share.dataset.blurb = title+' in PaperSky Live for Android. '+caption
   film.poster = poster
   film.src = src
   film.loop = !!poster
@@ -97,3 +101,20 @@ function menu(open){$('nav').classList.toggle('open',open);$('.menu').setAttribu
 $('.menu').onclick=()=>menu(!$('nav').classList.contains('open'))
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))menu(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('nav').classList.contains('open')){menu(false);$('.menu').focus()}})
+
+// Only the bundled films can be opened from a shared link.
+const requested = new URL(location.href).searchParams.get('watch')
+if(requested !== null) {
+  const card = scenes.findIndex(([id])=>String(id)===requested)
+  const preview = nodes('[data-movie]').find(a=>a.getAttribute('href')==='assets/'+requested+'.mp4')
+  if(card!==-1 || preview) {
+    if(card!==-1) rail.children[card].click()
+    else preview.click()
+    if(reduce.matches || navigator.connection?.saveData) film.pause()
+    popup.addEventListener('close',()=>{
+      const url = new URL(location.href)
+      url.searchParams.delete('watch')
+      history.replaceState(null,'',url)
+    },{once:true})
+  }
+}

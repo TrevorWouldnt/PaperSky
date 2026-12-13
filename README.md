@@ -6,7 +6,7 @@
 </p>
 <p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 15.1 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
 <p align="center">
-  <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
+  <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/story/">Watch the short film</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
   <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.17.0">Release notes</a> &nbsp; · &nbsp;
   <a href="guide/permissions.md">Privacy</a> &nbsp; · &nbsp;
   <a href="#enjoying-papersky">Support</a>

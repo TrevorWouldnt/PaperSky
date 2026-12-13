@@ -3,15 +3,60 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10112c">
-<title>PaperSky Live · Animated wallpapers for Android</title>
+<title>PaperSky Live · Free Android live wallpapers with weather and a depth clock</title>
+<link rel="canonical" href="https://trevorwouldnt.github.io/PaperSky/">
+<meta property="og:url" content="https://trevorwouldnt.github.io/PaperSky/">
+<meta property="og:site_name" content="PaperSky Live">
+<meta property="og:image" content="https://trevorwouldnt.github.io/PaperSky/assets/cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="620">
+<meta property="og:image:alt" content="Pip waving next to an Android clock tucked behind a mountain peak">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trevorwouldnt.github.io/PaperSky/assets/cover.png">
+<meta name="twitter:title" content="PaperSky Live · Ten free Android wallpapers">
+<meta name="twitter:description" content="Watch the train cross the valley, put your clock behind the skyline and meet a little robot named Pip.">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <meta name="description" content="Ten animated Android wallpapers in one APK. Watch fog drift over mountain valleys, set a clock behind the skyline and meet Pip, a tiny robot companion.">
 <meta property="og:title" content="PaperSky Live"><meta property="og:type" content="website">
 <meta property="og:description" content="Ten living landscapes, local weather, a layered clock and one little robot. Free for Android.">
-<meta property="og:image" content="https://trevorwouldnt.github.io/PaperSky/assets/cover.png">
+
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="assets/fonts/outfit.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="sky.css">
+<script defer src="share.js"></script>
 <script defer src="sky.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "PaperSky Live",
+  "url": "https://trevorwouldnt.github.io/PaperSky/",
+  "image": "https://trevorwouldnt.github.io/PaperSky/assets/cover.png",
+  "description": "Free Android live wallpapers with a layered clock, local weather, ten built-in scenes and a robot companion.",
+  "operatingSystem": "Android 12L or later",
+  "applicationCategory": "PersonalizationApplication",
+  "softwareVersion": "2.17.0",
+  "fileSize": "15.1 MB",
+  "downloadUrl": "https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "screenshot": [
+    "https://trevorwouldnt.github.io/PaperSky/assets/scenes/0.webp",
+    "https://trevorwouldnt.github.io/PaperSky/assets/scenes/2.webp",
+    "https://trevorwouldnt.github.io/PaperSky/assets/scenes/4.webp",
+    "https://trevorwouldnt.github.io/PaperSky/assets/scenes/8.webp"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "TrevorWouldnt",
+    "url": "https://github.com/TrevorWouldnt"
+  }
+}
+</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="definitions" aria-hidden="true">
@@ -52,6 +97,8 @@
 <div id="rail" aria-label="Animated scenes"></div>
 <noscript><a href="assets/tour.mp4">Play the 20-second scene tour</a></noscript>
 </section>
+<aside class="wrap send"><a href="story/" class="textlink"><svg><use href="#play"/></svg>How a clock became a world</a>
+<button class="sendbtn" type="button" data-share=""><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3M9 14l6 3"/></svg><span>Share PaperSky</span></button></aside>
 <section id="weather" class="wrap feature">
 <div class="landscape"><img id="weatherArt" src="assets/scenes/card-0.webp" width="512" height="683" alt="Mountain valley in clear weather" loading="lazy"><img src="assets/mist.webp" alt="" class="mist" loading="lazy"><div class="weather-tabs"><button aria-pressed="true">Clear</button><button aria-pressed="false">Fog</button></div></div>
 <div><div class="eyebrow">Live weather</div><h2>Watch the fog roll in.</h2><p>Low clouds slip behind the pines. Rain skips off the river and snow drifts past the clock. Follow your local weather or set the mood yourself.</p><p>Try <strong>Rolling</strong> under <strong>Motion &amp; atmosphere → Animation settings → Valley fog</strong>.</p><a class="textlink" href="assets/weather.mp4" data-movie="Weather in motion"><svg><use href="#play"/></svg>See the weather in motion</a></div>
@@ -71,5 +118,5 @@
 <small>Look for <b>Trevorwouldnt</b> before sending. Gifts are optional.</small></div></section>
 </main>
 <footer class="wrap"><a href="#top" class="brand"><img src="assets/icon.svg" width="34" height="34" alt="">PaperSky Live</a><a href="https://github.com/TrevorWouldnt/PaperSky/releases">Releases</a><a href="https://github.com/TrevorWouldnt/PaperSky/issues">Report an issue</a><a href="https://github.com/TrevorWouldnt/PaperSky/blob/main/guide/permissions.md">Privacy &amp; credits</a></footer>
-<dialog id="cinema" aria-labelledby="filmTitle"><div class="row"><h3 id="filmTitle">Preview</h3><button aria-label="Close preview" class="round close"><svg><use href="#cross"/></svg></button></div><video controls playsinline muted></video><p id="caption"></p></dialog>
+<dialog id="cinema" aria-labelledby="filmTitle"><div class="row"><h3 id="filmTitle">Preview</h3><button class="sendbtn" data-share=""><span>Share</span></button><button aria-label="Close preview" class="round close"><svg><use href="#cross"/></svg></button></div><video controls playsinline muted></video><p id="caption"></p></dialog>
 </body></html>

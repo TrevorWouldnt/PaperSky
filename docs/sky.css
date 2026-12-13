@@ -168,3 +168,12 @@ h1 span{margin-left:.045em;letter-spacing:-.035em}
 .copy p{max-width:522px}
 @media(max-width:760px){.copy p{max-width:430px}.vista{background-position:79% 100%}}
 @media(max-width:365px){h1{font-size:44px}}
+.send,.sendbtn{display:flex;align-items:center;gap:10px}
+.send{justify-content:space-between;flex-wrap:wrap;padding-top:12px}
+.send .textlink{margin:0}
+.sendbtn{margin-left:auto;font-size:14px;padding:8px 16px;min-height:42px;border-radius:32px;background:#ffffff0c;border:1px solid #ffffff30;font-weight:700}
+.sendbtn:hover{background:#ffffff20}
+.sendbtn svg{width:17px;height:17px}
+#cinema .row{gap:12px}
+#cinema .close{flex-shrink:0}
+@media(max-width:540px){.send .textlink{font-size:14px}.sendbtn{font-size:13px;padding:8px 13px}.send{align-items:start;gap:15px}.send .sendbtn{margin:0}#cinema h3{font-size:19px}#cinema .row{gap:7px}}
