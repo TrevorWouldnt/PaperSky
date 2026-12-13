@@ -4,7 +4,7 @@ document.querySelectorAll('[data-share]').forEach(button => {
   const original = label.textContent
   let timer
   button.addEventListener('click',async () => {
-    const link = new URL(button.dataset.share || location.pathname, location.origin)
+    const link = new URL(button.dataset.share || location.pathname, location.href)
     const data = {url:link.href,title:'PaperSky Live',text:button.dataset.blurb || 'Ten free live wallpapers for Android, with a clock behind the mountains and a little robot called Pip.'}
     if(navigator.share) {
       try { await navigator.share(data); return }
