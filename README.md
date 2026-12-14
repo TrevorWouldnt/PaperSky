@@ -2,17 +2,27 @@
   <a href="https://trevorwouldnt.github.io/PaperSky/"><img src="docs/assets/cover.png" width="100%" alt="PaperSky Live · Animated Android wallpapers with local weather, a layered clock and Pip"></a>
 </p>
 <p align="center">
-  <a href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk"><img src="docs/assets/get.svg" width="280" alt="Download the PaperSky Live 2.17.0 Android APK"></a>
+  <a href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk"><img src="docs/assets/get.svg" width="280" alt="Download the PaperSky Live 2.18.0 Android APK"></a>
 </p>
-<p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 15.1 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
+<p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 16.2 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
 <p align="center">
   <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/story/">Watch the short film</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
-  <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.17.0">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.18.0">Release notes</a> &nbsp; · &nbsp;
   <a href="guide/permissions.md">Privacy</a> &nbsp; · &nbsp;
   <a href="#enjoying-papersky">Support</a>
 </p>
 
 **All ten wallpapers come with the app.** Open PaperSky Live, choose a scene, then tap **Set wallpaper**. No photos, account, or internet connection are needed for the built-in scenes.
+
+## New in 2.18.0
+
+[Watch all ten scenes in 27 seconds](https://trevorwouldnt.github.io/PaperSky/?watch=tour) · [Compare both versions](https://trevorwouldnt.github.io/PaperSky/#depth)
+
+Tilt the snowy mountain to see the nearest pine slide in front of the Christmas tree. Watch sunlight move across the waves, or follow the clock as it slips behind the peaks. Rain and snow now move at different distances from the screen.
+
+- Choose **Scenes → Scene colors** for Original, Vivid or Max. Vivid is the new default.
+- Try **Motion & atmosphere → Animation settings → Tilt depth → Deep** with **Scene finish** on. The preview lets you drag the view even when your phone is lying flat.
+- [See the pine at three angles](docs/assets/depth/pines.png) or [compare the six suns](docs/assets/depth/sunlight.png).
 
 ## Pick a world
 
@@ -48,21 +58,21 @@ Want Pip to follow you into other apps? Enable roaming and allow Android to disp
 
 ## Install or update
 
-1. [Download the APK](https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk) on a device that supports Android live wallpapers.
+1. [Download the APK](https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk) on a device that supports Android live wallpapers.
 2. Open the downloaded file. If Android asks, allow installs from that source only if you trust it. You can switch the permission off after installing.
 3. Open the app, choose **Scenes**, then **Set wallpaper**. Confirm in the system picker. Once applied, your changes save automatically.
 
-Already using 2.16.0? Install over your current copy to keep your settings. The new build uses the same package name, certificate and permissions. **2.17.0** adds 32-bit ARM, x86 and x86-64 alongside ARM64. Fresh installs adapt animation settings to the phone.
+Already using 2.17.0? Install the update over your current copy to keep your settings. If PaperSky is your active wallpaper, you can leave it selected. The package name, signing certificate and permissions are unchanged. The APK supports ARM64, 32-bit ARM, x86 and x86-64.
 
 <details>
 <summary>Verify the download</summary>
 
-Package ID <code>app.papersky.wallpaper</code> · version code <code>33</code> · Android API 32+
+Package ID <code>app.papersky.wallpaper</code> · version code <code>34</code> · Android API 32+
 
-[SHA-256 checksum](downloads/PaperSky-Live-2.17.0.apk.sha256)
+[SHA-256 checksum](downloads/PaperSky-Live-2.18.0.apk.sha256)
 
 ```text
-b2857fb9cce051424d825cdc23fc6a9fdf142b3bf18ecfe5528848f9e1581f9e
+19efe6f99fbd5c230e046ab92bfa9cca72d27231dc62c5fb1d62484423bf3734
 ```
 
 This direct distribution uses the project's existing Android development signing certificate. The release APK is non-debuggable.
