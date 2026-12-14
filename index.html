@@ -22,9 +22,9 @@
 
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="assets/fonts/outfit.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="sky.css">
+<link rel="stylesheet" href="sky.css?v=2.18.0">
 <script defer src="share.js?v=2"></script>
-<script defer src="sky.js"></script>
+<script defer src="sky.js?v=2.18.0"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,9 +35,9 @@
   "description": "Free Android live wallpapers with a layered clock, local weather, ten built-in scenes and a robot companion.",
   "operatingSystem": "Android 12L or later",
   "applicationCategory": "PersonalizationApplication",
-  "softwareVersion": "2.17.0",
-  "fileSize": "15.1 MB",
-  "downloadUrl": "https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk",
+  "softwareVersion": "2.18.0",
+  "fileSize": "16.2 MB",
+  "downloadUrl": "https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk",
   "isAccessibleForFree": true,
   "offers": {
     "@type": "Offer",
@@ -45,7 +45,7 @@
     "priceCurrency": "USD"
   },
   "screenshot": [
-    "https://trevorwouldnt.github.io/PaperSky/assets/scenes/0.webp",
+    "https://trevorwouldnt.github.io/PaperSky/assets/depth/valley-vivid.png",
     "https://trevorwouldnt.github.io/PaperSky/assets/scenes/2.webp",
     "https://trevorwouldnt.github.io/PaperSky/assets/scenes/4.webp",
     "https://trevorwouldnt.github.io/PaperSky/assets/scenes/8.webp"
@@ -81,13 +81,13 @@
 <div class="copy">
 <div class="eyebrow"><svg viewBox="0 0 24 22" fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM5 12a1 1 0 1 0 2 0 1 1 0 0 0-2 0m12 0a1 1 0 1 0 2 0 1 1 0 0 0-2 0"/><path stroke="currentColor" d="m4 3 3 6m13-6-3 6"/></svg>Live wallpapers for Android</div>
 <h1>PaperSky <span>Live</span></h1>
-<p>Watch the weather sweep across ten animated landscapes. Tuck your clock behind the peaks and meet Pip, your tiny robot companion.</p>
-<div class="actions"><a class="button primary" download href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.17.0/downloads/PaperSky-Live-2.17.0.apk"><svg><use href="#download"/></svg>Download APK</a>
-<a class="button" data-movie="All ten wallpapers" href="assets/tour.mp4"><svg><use href="#play"/></svg>Watch preview</a></div>
-<div class="meta"><a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.17.0">v2.17.0</a><i></i>Android 12L+<i></i>No root required</div>
+<p>Tilt your phone to peek past snow-covered pines. Watch the weather change across ten living landscapes, tuck your clock behind a peak and meet Pip.</p>
+<div class="actions"><a class="button primary" download href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk"><svg><use href="#download"/></svg>Download APK</a>
+<a class="button" data-movie="All ten wallpapers" href="assets/tour.mp4?v=2.18.0"><svg><use href="#play"/></svg>Watch preview</a></div>
+<div class="meta"><a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.18.0">v2.18.0</a><i></i>Android 12L+<i></i>No root required</div>
 </div>
 <div class="showcase">
-<div class="phone"><video id="screen" muted loop playsinline poster="assets/scenes/0.webp" preload="none" aria-label="Mountain valley with the clock tucked behind the peak"></video></div>
+<div class="phone"><video id="screen" muted loop playsinline poster="assets/depth/valley-vivid.png" preload="none" aria-label="Five animated wallpapers with a clock behind the scenery"></video></div>
 <a href="#pip" class="friend" aria-label="Meet Pip"><img width="400" height="400" src="assets/pip/pip-classic.webp" alt=""></a>
 <button class="round motion" aria-label="Pause motion" title="Pause motion"><svg><use href="#pause"/></svg></button>
 </div></div></div>
@@ -95,10 +95,25 @@
 <section id="scenes" class="wrap scenes">
 <div class="row"><div><h2>Explore the wallpapers</h2><p>All ten come with the app. Pick a scene to see it move.</p></div><div class="arrows"><button class="round left" aria-label="Previous wallpapers"><svg><use href="#arrow"/></svg></button><button class="round right" aria-label="Next wallpapers"><svg><use href="#arrow"/></svg></button></div></div>
 <div id="rail" aria-label="Animated scenes"></div>
-<noscript><a href="assets/tour.mp4">Play the 20-second scene tour</a></noscript>
+<noscript><a href="assets/tour.mp4?v=2.18.0">Play the 27-second scene tour</a></noscript>
 </section>
 <aside class="wrap send"><a href="story/" class="textlink"><svg><use href="#play"/></svg>How a clock became a world</a>
 <button class="sendbtn" type="button" data-share=""><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3M9 14l6 3"/></svg><span>Share PaperSky</span></button></aside>
+<section id="depth" class="wrap feature flip" aria-labelledby="depth-title">
+<div class="compare" style="--vivid:78%">
+  <img src="assets/depth/valley-previous.png" width="810" height="1280" loading="lazy" alt="Mountain valley in PaperSky 2.17.0">
+  <img class="vivid" src="assets/depth/valley-vivid.png" width="810" height="1280" loading="lazy" alt="The same valley with a glowing sun and richer colors in 2.18.0">
+  <span class="divider" aria-hidden="true"><b>‹ ›</b></span>
+  <input id="reveal" type="range" min="0" max="100" value="78" aria-label="Reveal PaperSky 2.18.0" aria-describedby="compare-hint">
+  <div class="compare-ends"><button type="button" data-reveal="100" aria-label="Show all of 2.18.0">2.18.0</button><button type="button" data-reveal="0" aria-label="Show all of 2.17.0">2.17.0</button></div>
+</div>
+<div><div class="eyebrow">New in 2.18.0</div>
+<h2 id="depth-title">Catch the light.</h2>
+<p id="compare-hint">Drag the divider to see how the sun lights up the valley. In the app, open <strong>Scenes → Scene colors</strong> to switch between Original, Vivid and Max.</p>
+<p>Try <strong>Tilt depth → Deep</strong> in Animation settings. As you turn your phone, snowflakes drift closer and pine branches pass in front of the Christmas tree.</p>
+<div class="comparisons"><a class="textlink" href="assets/depth/pines.png">See the pine at three angles <svg aria-hidden="true"><use href="#out"/></svg></a>
+<a class="textlink" href="assets/depth/sunlight.png">Compare the six suns <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+</div></section>
 <section id="weather" class="wrap feature">
 <div class="landscape"><img id="weatherArt" src="assets/scenes/card-0.webp" width="512" height="683" alt="Mountain valley in clear weather" loading="lazy"><img src="assets/mist.webp" alt="" class="mist" loading="lazy"><div class="weather-tabs"><button aria-pressed="true">Clear</button><button aria-pressed="false">Fog</button></div></div>
 <div><div class="eyebrow">Live weather</div><h2>Watch the fog roll in.</h2><p>Low clouds slip behind the pines. Rain skips off the river and snow drifts past the clock. Follow your local weather or set the mood yourself.</p><p>Try <strong>Rolling</strong> under <strong>Motion &amp; atmosphere → Animation settings → Valley fog</strong>.</p><a class="textlink" href="assets/weather.mp4" data-movie="Weather in motion"><svg><use href="#play"/></svg>See the weather in motion</a></div>
@@ -108,6 +123,7 @@
 <div><div class="eyebrow">Meet Pip</div><h2>Small robot. <br>Big personality.</h2><p>Tap Pip to say hello, drag him across the skyline, or let him hitch a ride on a sailboat. Add two more companions and watch them play together.</p><p>Pip can also roam over other apps with your permission. He’s happy to stay on your wallpaper, too.</p></div></section>
 <section id="faq" class="wrap faq"><h2>Getting started</h2>
 <details open><summary>How do I set my first wallpaper?</summary><p>Download the APK to an Android 12L or newer device that supports live wallpapers. Open it and follow the Android installer. If prompted, allow installs from that source only if you trust it. Open PaperSky Live, pick a scene and tap <strong>Set wallpaper</strong>. Confirm in the system preview. Already using PaperSky? Changes save automatically.</p></details>
+<details><summary>How do I update from 2.17.0?</summary><p>Install the 16.2 MB APK over your current copy to keep your settings. If PaperSky is already your wallpaper, leave it selected. This update uses the same signing certificate and permissions. <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.18.0">Read the release notes and verify the download</a>.</p></details>
 <details><summary>Do I need root or my own photos?</summary><p>No. The ten animated wallpapers, clock, manual weather and Pip are built in and work offline. Importing your own pictures is optional. Root is only available as an advanced fallback for locating the keyboard.</p></details>
 <details><summary>Can I mix portrait and landscape scenes?</summary><p>Yes. In <strong>Scenes</strong>, enable <strong>Mix portrait &amp; landscape</strong>. Choose separate favorites for each orientation and set the rotation interval. A waterfall on the cover screen can turn into a sunset beach when you unfold and rotate.</p></details>
 <details><summary>How do I change the animations?</summary><p>Open <strong>Activities</strong> to preview each scene. Choose individual activities, keep just the main one, or turn them all off. New installations pick a starting frame rate based on your phone. Change the rate in <strong>Motion &amp; atmosphere</strong>.</p></details>

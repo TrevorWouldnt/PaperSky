@@ -27,7 +27,7 @@ function sync(){
   $('.motion use').setAttribute('href',paused?'#play':'#pause')
   if(active) {
     if(!hero.hasAttribute('src')) {
-      hero.src = 'assets/scenes/0.mp4'
+      hero.src = 'assets/depth/portraits.mp4'
       hero.addEventListener('loadedmetadata',()=>{hero.currentTime=1.5},{once:true})
     }
     hero.play().catch(err=>{if(err.name==='NotAllowedError'){paused=true;sync()}})
@@ -40,6 +40,18 @@ reduce.addEventListener('change',()=>{paused=reduce.matches;sync()})
 document.addEventListener('visibilitychange',sync)
 new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;sync()}).observe(hero)
 sync()
+const reveal = $('#reveal')
+function compare() {
+  const pct = reveal.valueAsNumber
+  reveal.parentElement.style.setProperty('--vivid', pct+'%')
+  reveal.setAttribute('aria-valuetext',pct+'% version 2.18.0, '+(100-pct)+'% version 2.17.0')
+}
+reveal.addEventListener('input',compare)
+nodes('[data-reveal]').forEach(button=>button.onclick=()=>{
+  reveal.value=button.dataset.reveal
+  compare()
+})
+compare()
 const rail = $('#rail')
 function show(src,title,caption='',poster=''){
   $('#filmTitle').textContent = title
@@ -106,7 +118,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('nav').classLis
 const requested = new URL(location.href).searchParams.get('watch')
 if(requested !== null) {
   const card = scenes.findIndex(([id])=>String(id)===requested)
-  const preview = nodes('[data-movie]').find(a=>a.getAttribute('href')==='assets/'+requested+'.mp4')
+  const preview = nodes('[data-movie]').find(a=>a.getAttribute('href').split('?')[0]==='assets/'+requested+'.mp4')
   if(card!==-1 || preview) {
     if(card!==-1) rail.children[card].click()
     else preview.click()
