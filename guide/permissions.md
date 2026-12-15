@@ -4,6 +4,7 @@ PaperSky Live works offline with its built-in art. Android's live wallpaper pick
 
 | When you choose | What happens |
 | --- | --- |
+| Pip’s Christmas tree | PaperSky saves the tree, decorations and gift progress on your device. Deliveries use your local calendar and play on Home. Replays leave saved progress alone. |
 | A photo | Android lets you pick a picture. The app keeps the imported image on your device. |
 | A city | Your search goes to Open-Meteo. The app saves the chosen place and recent conditions locally. |
 | Current location | Android can share an approximate location for a one-time fix. A city search works without location permission. |

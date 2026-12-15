@@ -2,27 +2,40 @@
   <a href="https://trevorwouldnt.github.io/PaperSky/"><img src="docs/assets/cover.png" width="100%" alt="PaperSky Live · Animated Android wallpapers with local weather, a layered clock and Pip"></a>
 </p>
 <p align="center">
-  <a href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk"><img src="docs/assets/get.svg" width="280" alt="Download the PaperSky Live 2.18.0 Android APK"></a>
+  <a href="https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.22.1/downloads/PaperSky-Live-2.22.1.apk"><img src="docs/assets/get.svg" width="280" alt="Download the PaperSky Live 2.22.1 Android APK"></a>
 </p>
-<p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 16.2 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
+<p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 16.5 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
 <p align="center">
   <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/story/">Watch the short film</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
-  <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.18.0">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.22.1">Release notes</a> &nbsp; · &nbsp;
   <a href="guide/permissions.md">Privacy</a> &nbsp; · &nbsp;
   <a href="#enjoying-papersky">Support</a>
 </p>
 
 **All ten wallpapers come with the app.** Open PaperSky Live, choose a scene, then tap **Set wallpaper**. No photos, account, or internet connection are needed for the built-in scenes.
 
-## New in 2.18.0
+## New in 2.22.1 · Pip’s Christmas deliveries
 
-[Watch all ten scenes in 27 seconds](https://trevorwouldnt.github.io/PaperSky/?watch=tour) · [Compare both versions](https://trevorwouldnt.github.io/PaperSky/#depth)
+<p align="center">
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=christmas"><img src="docs/assets/christmas.png" width="480" alt="Watch Pip fly a star-sealed parcel to the Christmas tree in Night forest"></a><br>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=christmas"><b>Watch the 7-second delivery</b></a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/assets/PaperSky-Christmas-calendar.pdf">Delivery calendar (PDF)</a>
+</p>
 
-Tilt the snowy mountain to see the nearest pine slide in front of the Christmas tree. Watch sunlight move across the waves, or follow the clock as it slips behind the peaks. Rain and snow now move at different distances from the screen.
+Pip starts with three presents and brings nine more by Christmas Day. Tap a box to send a sparkle from the ribbons to the star. Switch scenes or unfold your phone and the same pile comes with you.
 
-- Choose **Scenes → Scene colors** for Original, Vivid or Max. Vivid is the new default.
-- Try **Motion & atmosphere → Animation settings → Tilt depth → Deep** with **Scene finish** on. The preview lets you drag the view even when your phone is lying flat.
-- [See the pine at three angles](docs/assets/depth/pines.png) or [compare the six suns](docs/assets/depth/sunlight.png).
+[See the tree in all ten scenes](https://trevorwouldnt.github.io/PaperSky/#trees). Pip builds a timber deck above the forest path, nestles the tree into a snowbank in the mountains and finds a patch of dry sand on the coast. On Mars, the presents sit on a copper platform. On the hillside, look for a little bell on the trunk, just above the timber. Five turns of lights disappear behind the fir and come back around the tips.
+
+Search PaperSky settings for **gifts** and open **Pip’s Christmas tree**. Turn on **Show Pip** and **Animate the scene**. If you have a tree, keep it. Otherwise, tap **Start the tree on Home**. You can preview any delivery without changing what’s under your tree.
+
+## Northern lights
+
+[Watch eight seconds in Night forest](https://trevorwouldnt.github.io/PaperSky/?watch=aurora) · [Compare all five skies](https://trevorwouldnt.github.io/PaperSky/#aurora)
+
+<p align="center">
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=aurora"><img width="19%" src="docs/assets/aurora/0.webp" alt="Aurora above Mountain valley"> <img width="19%" src="docs/assets/aurora/2.webp" alt="Northern lights in Night forest"> <img width="19%" src="docs/assets/aurora/4.webp" alt="Aurora on Snowy mountain"> <img width="19%" src="docs/assets/aurora/6.webp" alt="Curtain of light below the Moon"> <img width="19%" src="docs/assets/aurora/8.webp" alt="Aurora beneath the ringed planet"></a>
+</p>
+
+Watch the light travel through groups of fine rays. The arc follows a different skyline in each scene. In Mountain valley and Snowy mountain it appears as the sky darkens. Look for **Aurora curtains** in each scene’s activities. These are artistic effects, independent of real aurora forecasts.
 
 ## Pick a world
 
@@ -42,8 +55,8 @@ Tap a preview to open its video or [browse all ten on the site](https://trevorwo
 </p>
 
 - **Choose each orientation.** Turn on **Scenes → Mix portrait & landscape** to pair a snowy summit with a beach at sunset. Pick several favorites for automatic rotation.
-- **Direct the action.** Choose from 40 activities. Keep the gondola running, hide the skiers, or watch a pod of dolphins surface near the lighthouse.
-- **Give the clock depth.** Tilt your phone to shift the foreground. Set the time behind the skyline and keep seconds in view.
+- **Direct the action.** Choose from 44 activities. Keep the gondola running, hide the skiers, or watch a pod of dolphins surface near the lighthouse.
+- **Give the clock depth.** [See how the layers move](https://trevorwouldnt.github.io/PaperSky/#depth) as you tilt your phone. Set the time behind the skyline and keep seconds in view.
 - **Follow the weather.** Pick a city to follow the light and local conditions. For mist any time, try **Motion & atmosphere → Animation settings → Valley fog → Rolling**. [Compare weather conditions](https://trevorwouldnt.github.io/PaperSky/#weather).
 
 ## Meet Pip
@@ -58,21 +71,21 @@ Want Pip to follow you into other apps? Enable roaming and allow Android to disp
 
 ## Install or update
 
-1. [Download the APK](https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.18.0/downloads/PaperSky-Live-2.18.0.apk) on a device that supports Android live wallpapers.
+1. [Download the APK](https://raw.githubusercontent.com/TrevorWouldnt/PaperSky/v2.22.1/downloads/PaperSky-Live-2.22.1.apk) on a device that supports Android live wallpapers.
 2. Open the downloaded file. If Android asks, allow installs from that source only if you trust it. You can switch the permission off after installing.
 3. Open the app, choose **Scenes**, then **Set wallpaper**. Confirm in the system picker. Once applied, your changes save automatically.
 
-Already using 2.17.0? Install the update over your current copy to keep your settings. If PaperSky is your active wallpaper, you can leave it selected. The package name, signing certificate and permissions are unchanged. The APK supports ARM64, 32-bit ARM, x86 and x86-64.
+Already using PaperSky? Install the update over your current copy to keep your settings. If PaperSky is your active wallpaper, you can leave it selected. The package name, signing certificate and permissions are unchanged. The APK supports ARM64, 32-bit ARM, x86 and x86-64.
 
 <details>
 <summary>Verify the download</summary>
 
-Package ID <code>app.papersky.wallpaper</code> · version code <code>34</code> · Android API 32+
+Package ID <code>app.papersky.wallpaper</code> · version code <code>39</code> · Android API 32+
 
-[SHA-256 checksum](downloads/PaperSky-Live-2.18.0.apk.sha256)
+[SHA-256 checksum](downloads/PaperSky-Live-2.22.1.apk.sha256)
 
 ```text
-19efe6f99fbd5c230e046ab92bfa9cca72d27231dc62c5fb1d62484423bf3734
+9f6fb1d351607ae5e7748c0e6c047dca79d84d68c84125bf22cf3d1f5f379545
 ```
 
 This direct distribution uses the project's existing Android development signing certificate. The release APK is non-debuggable.

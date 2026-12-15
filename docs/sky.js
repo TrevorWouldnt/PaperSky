@@ -91,7 +91,7 @@ arrows()
 nodes('[data-movie]').forEach(a=>a.onclick=e=>{
   if(e.metaKey || e.ctrlKey || e.shiftKey) return
   e.preventDefault()
-  show(a.href,a.dataset.movie)
+  show(a.href,a.dataset.movie,a.dataset.caption,a.dataset.poster)
 })
 $('.close').onclick=()=>popup.close()
 popup.onclick=e=>{
@@ -130,3 +130,11 @@ if(requested !== null) {
     },{once:true})
   }
 }
+
+// Open the setup instructions for deep links as well as taps within the page.
+function revealTreeHelp(){
+  if(location.hash === '#tree-help' || location.hash === '#trees') $(location.hash).open = true
+}
+window.addEventListener('hashchange', revealTreeHelp)
+$('.delivery-links a[href="#tree-help"]').addEventListener('click', () => { $('#tree-help').open = true })
+revealTreeHelp()
