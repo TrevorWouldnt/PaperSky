@@ -192,3 +192,56 @@ h1 span{margin-left:.045em;letter-spacing:-.035em}
 .comparisons{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:20px}
 .comparisons .textlink{font-size:15px;min-height:40px;margin:0}
 .comparisons svg{width:16px}
+
+/* The player loads the seasonal film on demand. Its cover is a frame from the app. */
+.season-link{display:inline-flex;align-items:center;color:#ffe5b9;gap:9px;margin-top:10px;min-height:44px;font-size:14px;font-weight:700}
+.season-link svg{width:18px;height:18px}
+.season-link svg:last-child{width:15px}
+.season-link:hover{text-decoration:underline;text-underline-offset:4px}
+.delivery{display:grid;align-items:center;grid-template-columns:1.04fr 1fr;gap:clamp(28px,5vw,78px);margin-top:clamp(48px,7vw,96px);padding:clamp(22px,3.5vw,54px);border-radius:38px;border:1px solid #9cffe22e;background:radial-gradient(ellipse at 12% 20%,#18494466,transparent 60%),linear-gradient(125deg,#102b36,#12152f)}
+.delivery-film{position:relative;display:block;isolation:isolate;border-radius:25px;background:#112d32;overflow:hidden;box-shadow:0 15px 35px #06051c55}
+.delivery-film img{width:100%;height:auto}
+.delivery-film span{position:absolute;top:5%;left:4%;display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 15px;border-radius:26px;background:#090f22d9;color:white;border:1px solid #fff4;font:600 16px/1.3 Outfit,sans-serif}
+.delivery-film svg{width:17px;color:var(--sun)}
+.delivery-film:hover span,.delivery-film:focus-visible span{background:var(--sun);color:#18162b}
+.delivery-film:hover svg,.delivery-film:focus-visible svg{color:#18162b}
+.delivery-copy .eyebrow{color:#99e6cc;justify-content:start}
+.delivery h2{font-size:clamp(36px,4.3vw,62px);margin:14px 0 20px;text-wrap:balance}
+.delivery p{color:#e0e4f1;font-size:clamp(15px,1.23vw,18px);line-height:1.65;text-wrap:pretty}
+.delivery p+p{margin-top:12px}
+.delivery-links{display:flex;gap:0 22px;flex-wrap:wrap;margin-top:12px}
+.delivery-links .textlink{min-height:44px;margin:0;font-size:15px}
+.delivery-links svg{width:16px}
+#tree-help p+p{padding-top:0}
+@media(max-width:800px){
+  .delivery{display:flex;flex-direction:column;gap:22px;border-radius:28px;max-width:545px}
+  .delivery-film{border-radius:18px;width:100%}
+  .delivery h2{font-size:clamp(32px,7vw,43px);margin:10px 0 15px}
+  .delivery-film span{font-size:14px;padding:6px 12px}
+  .delivery-links{gap:0 14px}
+  .delivery-links .textlink{font-size:14px}
+  .season-link{font-size:13px;margin-top:4px}
+}
+
+.winter-worlds{margin-top:24px;border-block:1px solid var(--line)}
+.winter-worlds summary{color:var(--sun)}
+.winter-worlds h3{font:540 20px/1.25 Outfit;margin:0 0 15px}
+.winter-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 14px;margin-bottom:32px}
+.winter-strip a{text-decoration:none;border-radius:14px}
+.winter-strip img{width:100%;height:auto;border-radius:14px;margin-bottom:9px}
+.winter-strip a:hover img,.winter-strip a:focus-visible img{outline:2px solid var(--sun)}
+.winter-strip b,.winter-strip span{display:block;text-wrap:balance}
+.winter-strip b{font:550 17px/1.25 Outfit}
+.winter-strip span{font-size:14px;color:var(--copy);margin-top:4px}
+@media(max-width:850px){.winter-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:550px){.winter-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.winter-strip b{font-size:16px}.winter-strip span{font-size:13px}}
+
+.gift-close{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:linear-gradient(155deg,#273447,#0e192a);border-radius:20px;gap:4px;margin-bottom:20px;padding:12px 4px 20px}
+.gift-close figure{margin:0;text-align:center}
+.gift-close img{width:100%;height:auto}
+.gift-close figcaption{font:500 clamp(12px,1.8vw,17px)/1.2 Outfit;color:#ffda96;text-wrap:balance}
+.northern{padding:clamp(30px,6vw,72px) 0;border-block:1px solid var(--line)}
+.northern h2{margin:10px 0 18px}
+.northern p{color:var(--copy);max-width:670px;margin-bottom:14px}
+.northern .winter-strip{margin:22px auto 0}
+.northern .winter-strip a{text-decoration:none}
