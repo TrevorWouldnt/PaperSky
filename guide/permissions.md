@@ -4,13 +4,17 @@ PaperSky Live works offline with its built-in art. Android's live wallpaper pick
 
 | When you choose | What happens |
 | --- | --- |
+| Pip’s expeditions | The five trips work offline. PaperSky saves your current chapter, completed routes and crew choices locally. **Tour this pair** temporarily shows two built-in scenes. Your usual selection returns when you finish or end the trip. |
+| Share PNG | From the Field journal, Android lets you choose an app to receive an illustrated postcard and a link to the scene pair. The card uses bundled artwork. Your Home screen, imported photos and location stay private. |
+| Home zones | PaperSky stores the rectangles you draw on its preview. The editor works without screen capture, Accessibility or overlay access. |
+| Weather memory and seasons | To show lingering moisture and snow, PaperSky keeps a recent ground condition on your device. Seasons use the date and your selected place, if any. Neither effect requests a new location. |
 | Aurora curtains | PaperSky draws the northern lights on your device without a location or forecast. Style and brightness apply to all five aurora scenes. **Preview on a clear night** changes only the preview. |
 | Pip’s Christmas tree | PaperSky saves the tree, decorations and gift progress on your device. Deliveries use your local calendar and play on Home. Replays leave saved progress alone. |
 | A photo | Android lets you pick a picture. The app keeps the imported image on your device. |
 | A city | Your search goes to Open-Meteo. The app saves the chosen place and recent conditions locally. |
 | Current location | Android can share an approximate location for a one-time fix. A city search works without location permission. |
 | Live weather | PaperSky requests weather for the selected coordinates from Open-Meteo. Nearby US observations may use the National Weather Service. Turn off live weather for manual effects. |
-| Roaming Pip | Android's display-over-other-apps permission lets Pip appear outside the wallpaper. A foreground service runs during roaming and can show a notification with controls. |
+| Roaming Pip | Android's display-over-other-apps permission lets Pip appear outside the wallpaper. A foreground service runs during roaming and can show a notification with controls. During an expedition, roaming Pip returns to the wallpaper on Home and resumes roaming when you leave. |
 | Screen reactions | The optional **PaperSky Pip** Accessibility service uses launcher positions, control information, taps, scrolling and window edges locally. Disable it in Android Accessibility settings at any time. |
 
 **For advanced users** — An optional keyboard-edge fallback on rooted phones and an optional One UI Home integration are separate from the wallpaper. Leave both off on a regular Android phone. Restrictions set by Android or your device administrator may limit optional features.
