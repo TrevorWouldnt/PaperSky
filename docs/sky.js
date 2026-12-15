@@ -40,18 +40,22 @@ reduce.addEventListener('change',()=>{paused=reduce.matches;sync()})
 document.addEventListener('visibilitychange',sync)
 new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;sync()}).observe(hero)
 sync()
-const reveal = $('#reveal')
-function compare() {
-  const pct = reveal.valueAsNumber
-  reveal.parentElement.style.setProperty('--vivid', pct+'%')
-  reveal.setAttribute('aria-valuetext',pct+'% version 2.18.0, '+(100-pct)+'% version 2.17.0')
-}
-reveal.addEventListener('input',compare)
-nodes('[data-reveal]').forEach(button=>button.onclick=()=>{
-  reveal.value=button.dataset.reveal
+nodes('.compare').forEach(panel=>{
+  const reveal = panel.querySelector('input')
+  const current = panel.querySelector('[data-reveal="100"]').textContent
+  const original = panel.querySelector('[data-reveal="0"]').textContent
+  function compare() {
+    const pct = reveal.valueAsNumber
+    panel.style.setProperty('--vivid', pct+'%')
+    reveal.setAttribute('aria-valuetext',pct+'% '+current+', '+(100-pct)+'% '+original)
+  }
+  reveal.addEventListener('input',compare)
+  panel.querySelectorAll('[data-reveal]').forEach(button=>button.onclick=()=>{
+    reveal.value=button.dataset.reveal
+    compare()
+  })
   compare()
 })
-compare()
 const rail = $('#rail')
 function show(src,title,caption='',poster=''){
   $('#filmTitle').textContent = title
@@ -119,15 +123,18 @@ const requested = new URL(location.href).searchParams.get('watch')
 if(requested !== null) {
   const card = scenes.findIndex(([id])=>String(id)===requested)
   const preview = nodes('[data-movie]').find(a=>a.getAttribute('href').split('?')[0]==='assets/'+requested+'.mp4')
+  function clearRequest() {
+    const url = new URL(location.href)
+    url.searchParams.delete('watch')
+    history.replaceState(history.state,'',url)
+  }
   if(card!==-1 || preview) {
     if(card!==-1) rail.children[card].click()
     else preview.click()
     if(reduce.matches || navigator.connection?.saveData) film.pause()
-    popup.addEventListener('close',()=>{
-      const url = new URL(location.href)
-      url.searchParams.delete('watch')
-      history.replaceState(null,'',url)
-    },{once:true})
+    popup.addEventListener('close', clearRequest, {once:true})
+  } else {
+    clearRequest()
   }
 }
 
