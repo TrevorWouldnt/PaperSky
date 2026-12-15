@@ -6,7 +6,7 @@
 </p>
 <p align="center"><b>Android 12L and newer</b> &nbsp; · &nbsp; 16.6 MB &nbsp; · &nbsp; Free &nbsp; · &nbsp; No root required</p>
 <p align="center">
-  <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/story/">Watch the short film</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp;
+  <a href="https://trevorwouldnt.github.io/PaperSky/">Visit the site</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/story/">Watch the short film</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#scenes">Interactive gallery</a> &nbsp; · &nbsp; <a href="https://trevorwouldnt.github.io/PaperSky/#pair">Try a pair</a> &nbsp; · &nbsp;
   <a href="https://github.com/TrevorWouldnt/PaperSky/releases/tag/v2.22.2">Release notes</a> &nbsp; · &nbsp;
   <a href="guide/permissions.md">Privacy</a> &nbsp; · &nbsp;
   <a href="#enjoying-papersky">Support</a>
@@ -54,24 +54,29 @@ Pip starts with three presents and brings nine more by Christmas Day. Tap a box 
 
 Search PaperSky settings for **gifts** and open **Pip’s Christmas tree**. Turn on **Show Pip** and **Animate the scene**. If you have a tree, keep it. Otherwise, tap **Start the tree on Home**. You can preview any delivery without changing what’s under your tree.
 
-## Pick a world
+## Pick your pair
+
+[Preview all 25 combinations](https://trevorwouldnt.github.io/PaperSky/#pair) in your browser. Choose two scenes, tap either screen to see it move and use **Share pair** to send a link. Try [snowy peaks and a sunset beach](https://trevorwouldnt.github.io/PaperSky/?pair=4-3#pair), [a forest and its river](https://trevorwouldnt.github.io/PaperSky/?pair=2-5#pair) or [the Moon and Mars](https://trevorwouldnt.github.io/PaperSky/?pair=6-9#pair).
+
+To use a pair on your phone, open **Scenes → Mix portrait & landscape** in PaperSky and select the two scenes. Choose multiple favorites to rotate them automatically.
+
+### Watch a scene
 
 Tap a preview to open its video or [browse all ten on the site](https://trevorwouldnt.github.io/PaperSky/#scenes). The clips come from the Android renderer. Each picture below shows the same app with a different wallpaper.
 
 <p align="center">
-  <a href="docs/assets/scenes/0.mp4"><img width="19%" alt="Mountain valley and steam train" src="docs/assets/scenes/0.webp"></a>
-  <a href="docs/assets/scenes/2.mp4"><img width="19%" alt="Night forest and aurora" src="docs/assets/scenes/2.webp"></a>
-  <a href="docs/assets/scenes/4.mp4"><img width="19%" alt="Snowy mountain and gondola" src="docs/assets/scenes/4.webp"></a>
-  <a href="docs/assets/scenes/6.mp4"><img width="19%" alt="Moon and observatory" src="docs/assets/scenes/6.webp"></a>
-  <a href="docs/assets/scenes/8.mp4"><img width="19%" alt="Ringed planet and space station" src="docs/assets/scenes/8.webp"></a><br>
-  <a href="docs/assets/scenes/1.mp4"><img width="19%" alt="Desert" src="docs/assets/scenes/1.webp"></a>
-  <a href="docs/assets/scenes/3.mp4"><img width="19%" alt="Coast" src="docs/assets/scenes/3.webp"></a>
-  <a href="docs/assets/scenes/5.mp4"><img width="19%" alt="Forest stream" src="docs/assets/scenes/5.webp"></a>
-  <a href="docs/assets/scenes/7.mp4"><img width="19%" alt="Sun" src="docs/assets/scenes/7.webp"></a>
-  <a href="docs/assets/scenes/9.mp4"><img width="19%" alt="Mars" src="docs/assets/scenes/9.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=0"><img width="19%" alt="Mountain valley and steam train" src="docs/assets/scenes/0.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=2"><img width="19%" alt="Night forest and aurora" src="docs/assets/scenes/2.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=4"><img width="19%" alt="Snowy mountain and gondola" src="docs/assets/scenes/4.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=6"><img width="19%" alt="Moon and observatory" src="docs/assets/scenes/6.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=8"><img width="19%" alt="Ringed planet and space station" src="docs/assets/scenes/8.webp"></a><br>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=1"><img width="19%" alt="Desert" src="docs/assets/scenes/1.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=3"><img width="19%" alt="Coast" src="docs/assets/scenes/3.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=5"><img width="19%" alt="Forest stream" src="docs/assets/scenes/5.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=7"><img width="19%" alt="Sun" src="docs/assets/scenes/7.webp"></a>
+  <a href="https://trevorwouldnt.github.io/PaperSky/?watch=9"><img width="19%" alt="Mars" src="docs/assets/scenes/9.webp"></a>
 </p>
 
-- **Choose each orientation.** Turn on **Scenes → Mix portrait & landscape** to pair a snowy summit with a beach at sunset. Pick several favorites for automatic rotation.
 - **Direct the action.** Choose from 44 activities. Keep the gondola running, hide the skiers, or watch a pod of dolphins surface near the lighthouse.
 - **Give the clock depth.** [See how the layers move](https://trevorwouldnt.github.io/PaperSky/#depth) as you tilt your phone. Set the time behind the skyline and keep seconds in view.
 - **Follow the weather.** Pick a city to follow the light and local conditions. For mist any time, try **Motion & atmosphere → Animation settings → Valley fog → Rolling**. [Compare weather conditions](https://trevorwouldnt.github.io/PaperSky/#weather).
