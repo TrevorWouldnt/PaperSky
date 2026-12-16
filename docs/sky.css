@@ -273,3 +273,47 @@ h1 span{margin-left:.045em;letter-spacing:-.035em}
 .valley-pair img{display:block;width:100%;height:auto}
 @media(max-width:850px){.valley{grid-template-columns:1fr}.valley-copy{display:contents}.valley .eyebrow{order:-3}.valley h2{order:-2;margin:0}.valley #river-hint{order:-1}.valley-pair{margin:0}}
 @media(max-width:640px){.valley{gap:16px}.valley-pair{gap:10px}.valley-pair a{border-radius:14px}.valley p{font-size:15px}}
+
+/* PaperSky 3.5 gallery and the two views of each new place. */
+.scene-tools{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
+.scene-tools .textlink{margin:0;min-height:44px;font-size:15px}
+.scene-tools svg{width:17px}
+.world{background:radial-gradient(ellipse at left bottom,#2c4160,transparent 70%),linear-gradient(120deg,#221c41,#151933);border-color:#b8cfff33}
+.world .delivery-film{background:#171632}
+.world .delivery-copy .eyebrow{color:#9fe6f4}
+#other-view[hidden]{display:none}
+#other-view{margin:10px auto 0;color:var(--sun);min-height:44px}
+#cinema:has(#other-view:not([hidden])) video{max-height:calc(95dvh - 221px);min-height:104px}
+#cinema .row{flex-wrap:nowrap}
+#filmTitle{min-width:0;overflow-wrap:anywhere}
+#cinema .sendbtn{flex-shrink:0}
+#cinema .sendbtn[hidden]{display:none}
+.checksum,#download-help code{font-size:.92em;overflow-wrap:anywhere}
+.checksum{display:block;user-select:all;color:#e1e3ff}
+.meta{flex-wrap:wrap}
+@media(max-width:760px){
+  .scene-tools{gap:0 16px}
+  .scene-tools .textlink{font-size:14px}
+  .meta{row-gap:0}
+}
+@media(max-width:400px){
+  .meta{font-size:11px;gap:5px}
+  #cinema .row{padding-left:0}
+  #cinema h3{font-size:17px}
+  .scene-tools{gap:0 13px}
+  .scene-tools .textlink{font-size:13px}
+}
+@media(max-width:365px){
+  .meta{letter-spacing:-.2px;font-size:10.5px}
+  .scene-tools .textlink svg{display:none}
+}
+@media(max-height:540px) and (orientation:landscape){
+  #cinema{padding:8px 12px}
+  #cinema .row{padding-bottom:5px}
+  #cinema:has(#other-view:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) minmax(185px,31vw);gap:6px 12px}
+  #cinema:has(#other-view:not([hidden])):not([open]){display:none}
+  #cinema:has(#other-view:not([hidden])) .row{grid-column:1/-1}
+  #cinema:has(#other-view:not([hidden])) video{max-height:calc(94dvh - 88px);max-width:54vw;grid-row:2/4}
+  #cinema:has(#other-view:not([hidden])) p{align-self:end;margin:0;padding:0}
+  #other-view{align-self:start;margin:0;justify-self:start}
+}

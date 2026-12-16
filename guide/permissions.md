@@ -4,6 +4,9 @@ PaperSky Live works offline with its built-in art. Android's live wallpaper pick
 
 | When you choose | What happens |
 | --- | --- |
+| Pip’s World | The app icon, widget and shortcut open the same full-screen wallpaper. You can zoom, play games and visit the Workshop without granting overlay or Accessibility access. A visiting playmate leaves your saved crew unchanged. |
+| Sounds | The app plays sounds stored on your device. It uses no microphone. The speaker control mutes the current visit. The separate option to hear Pip outside his world starts off. Phone sound settings, Do Not Disturb and the **Quiet with other media** option can silence playback. |
+| Pip chooses | Pip can visit another built-in scene when a chapter or trip calls for it. Turn this off under **Scenes** for manual selection or timed rotation. |
 | Pip’s expeditions | The five trips work offline. PaperSky saves your current chapter, completed routes and crew choices locally. **Tour this pair** temporarily shows two built-in scenes. Your usual selection returns when you finish or end the trip. |
 | Share PNG | From the Field journal, Android lets you choose an app to receive an illustrated postcard and a link to the scene pair. The card uses bundled artwork. Your Home screen, imported photos and location stay private. |
 | Home zones | PaperSky stores the rectangles you draw on its preview. The editor works without screen capture, Accessibility or overlay access. |
@@ -22,6 +25,10 @@ PaperSky Live works offline with its built-in art. Android's live wallpaper pick
 ## Data sources
 
 Weather data from [Open-Meteo](https://open-meteo.com/) and place names from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Additional US observations from [NOAA / National Weather Service](https://www.weather.gov/). PaperSky translates observations into illustrated effects, so conditions can differ from what you see outdoors.
+
+## Clock credits
+
+PaperSky includes numeral subsets of Limelight, Bagel Fat One, Bodoni Moda, Caveat, Orbitron, Black Ops One, Bebas Neue, Press Start 2P, Alfa Slab One and DSEG7 Classic. These are bundled under the [SIL Open Font License 1.1](https://openfontlicense.org/), with credits and license notices in the app package. They require no font downloads.
 
 ## Reporting problems
 

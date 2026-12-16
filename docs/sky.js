@@ -1,17 +1,36 @@
 const $ = selector => document.querySelector(selector)
 const nodes = selector => [...document.querySelectorAll(selector)]
-const scenes = [
-  [0,'Mountain valley','A steam train crosses the viaduct above a kayaker on the river.'],
-  [2,'Night forest','An owl and a lantern-lit treehouse beneath the northern lights.'],
-  [4,'Snowy mountain','Gondolas pass above a chalet village and skiers carve through the snow.'],
-  [3,'Coast','Dolphins surface off the beach as a tug passes the lighthouse.'],
-  [8,'Ringed planet','A rotating station and luminous sky rays drift through a meteor shower.'],
-  [1,'Desert','A camel caravan crests the dunes as a sandboarder heads downhill.'],
-  [5,'Forest stream','A family of ducks floats past the watermill. Watch for jumping trout.'],
-  [6,'Moon','An astronaut, a rover and a rocket share a quiet lunar valley.'],
-  [7,'Sun','Skimmers race the solar flares above fields of lava geysers.'],
-  [9,'Mars','Watch a parachute lander approach a greenhouse on the red planet.']
+// IDs 0–9 are the original single-orientation places. Each newer place has
+// two different recordings, one for each orientation, and a single gallery card.
+const places = [
+  [30, 'Homecoming', 'Pip lights the cottage porch. Look for a visitor by the garden path.', 'Pip rides the garden swing under the moon.'],
+  [10, 'Floating Island', 'Pip waves from the tree above the waterfall.', 'Pip rides the airship past the lookout.'],
+  [28, 'Neon Square', 'A yellow cab stops beneath the glowing billboards.', 'Watch the billboards change above the crosswalk.'],
+  [16, 'Koi Garden', 'Pip lights the shrine lanterns as petals drift over the pond.', 'Pip shakes a blossom branch above the koi.'],
+  [18, 'Kelp Reef', 'Pip tends the coral while the sea turtle swims by.', 'Pip pilots the little submarine above the reef.'],
+  [24, 'Town Square Bakery', 'Pip warms up at the bakery window.', 'Pip catches the delivery bike on its rounds.'],
+  [22, 'Twilight City', 'Pip catches a train above the river.', 'The beacon sweeps over the water as a ferry passes.'],
+  [26, 'Hillside Village', 'Pip rings the bell over the village postbox.', 'Pip visits the sheep below the bell tower.'],
+  [12, 'Canal Avenue', 'Pip cruises along the canal below the old bridge.', 'Pip lights the bridge beside the window gardens.'],
+  [14, 'Firefly Marsh', 'Listen for the frog as Pip explores the lily pads.', 'Pip lights the lotus as the fireflies gather.'],
+  [20, 'Aegean Harbor', 'Pip greets the cat by the harbor steps.', 'Pip sails past white houses and blue domes.']
 ]
+const classics = [
+  [0,'Mountain valley','Pip spins the windmill above the river.'],
+  [2,'Night forest','Pip lights the treehouse under the northern lights.'],
+  [4,'Snowy mountain','Pip rides a gondola past the chalet village.'],
+  [3,'Coast','Pip signals from the lighthouse as the tug passes.'],
+  [8,'Ringed planet','Pip joins the orbiting station above the valley.'],
+  [1,'Desert','Pip stops by the campfire beneath the dunes.'],
+  [5,'Forest stream','Pip turns the waterwheel as the ducks swim past.'],
+  [6,'Moon','Pip visits the observatory above the lunar valley.'],
+  [7,'Sun','Pip races a skimmer past the solar flares.'],
+  [9,'Mars','Pip tends a greenhouse in the Martian outpost.']
+]
+const scenes = [...places.flatMap(([id, name, tall, wide]) =>
+  [[id, name, tall], [id+1, name, wide]]), ...classics]
+const sceneById = new Map(scenes.map(scene => [scene[0], scene]))
+const gallery = [...places.map(([id])=>sceneById.get(id)), ...classics]
 const reduce = matchMedia('(prefers-reduced-motion: reduce)')
 const hero = $('#screen')
 const popup = $('#cinema')
@@ -57,26 +76,43 @@ nodes('.compare').forEach(panel=>{
   compare()
 })
 const rail = $('#rail')
-function show(src,title,caption='',poster=''){
+const otherView = $('#other-view')
+function showScene(id) {
+  const [, name, caption] = sceneById.get(id)
+  show('assets/scenes/'+id+'.mp4', name, caption, 'assets/scenes/'+id+'.webp', id >= 10)
+  if (id >= 10) {
+    otherView.textContent = id % 2 === 0 ? 'Watch in landscape' : 'Watch in portrait'
+    otherView.onclick = () => showScene(id ^ 1)
+  }
+}
+function show(src,title,caption='',poster='',paired=false){
+  otherView.hidden = !paired
   $('#filmTitle').textContent = title
   $('#caption').textContent = caption
   const share = $('#cinema [data-share]')
   const file = new URL(src, location.href).pathname.split('/').pop().replace('.mp4','')
   share.dataset.share = '?watch='+encodeURIComponent(file)
+  share.querySelector('span').textContent = 'Share'
   share.dataset.blurb = title+' in PaperSky Live for Android. '+caption
-  film.poster = poster
+  if (poster) film.poster = poster
+  else film.removeAttribute('poster')
   film.src = src
   film.loop = !!poster
-  popup.showModal()
+  if (!popup.open) popup.showModal()
+  if (new URL(location.href).searchParams.has('watch')) {
+    const link = new URL(location.href)
+    link.searchParams.set('watch', file)
+    history.replaceState(history.state, '', link)
+  }
   sync()
   film.play().catch(()=>{})
 }
-for (const [id,name,desc] of scenes) {
+for (const [id,name] of gallery) {
   const card=document.createElement('button')
   card.className='card'
   card.setAttribute('aria-label','Preview '+name)
   card.innerHTML='<img alt="" loading="lazy" src="assets/scenes/card-'+id+'.webp"><svg><use href="#play"/></svg><b>'+name+'</b>'
-  card.onclick=()=>show('assets/scenes/'+id+'.mp4', name, desc, 'assets/scenes/'+id+'.webp')
+  card.onclick=()=>showScene(id)
   rail.append(card)
 }
 function move(direction){
@@ -92,6 +128,11 @@ $('.right').onclick=()=>move(1)
 rail.onscroll=arrows
 new ResizeObserver(arrows).observe(rail)
 arrows()
+nodes('[data-scene]').forEach(a=>a.addEventListener('click',event=>{
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  showScene(Number(a.dataset.scene))
+}))
 nodes('[data-movie]').forEach(a=>a.onclick=e=>{
   if(e.metaKey || e.ctrlKey || e.shiftKey) return
   e.preventDefault()
@@ -129,7 +170,7 @@ if(requested !== null) {
     history.replaceState(history.state,'',url)
   }
   if(card!==-1 || preview) {
-    if(card!==-1) rail.children[card].click()
+    if(card!==-1) showScene(scenes[card][0])
     else preview.click()
     if(reduce.matches || navigator.connection?.saveData) film.pause()
     popup.addEventListener('close', clearRequest, {once:true})
@@ -140,8 +181,9 @@ if(requested !== null) {
 
 // Open the setup instructions for deep links as well as taps within the page.
 function revealTreeHelp(){
-  if(location.hash === '#tree-help' || location.hash === '#trees') $(location.hash).open = true
+  if(['#tree-help','#trees','#world-help','#download-help','#cottage-help'].includes(location.hash)) $(location.hash).open = true
 }
 window.addEventListener('hashchange', revealTreeHelp)
+$('#world a[href="#world-help"]').addEventListener('click',()=>{ $('#world-help').open=true })
 $('.delivery-links a[href="#tree-help"]').addEventListener('click', () => { $('#tree-help').open = true })
 revealTreeHelp()
