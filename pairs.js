@@ -9,8 +9,7 @@
     views[side].addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       event.preventDefault()
-      const [id, name, description] = scenes.find(([id]) => id === Number(pick.value))
-      show('assets/scenes/'+id+'.mp4', name, description, 'assets/scenes/'+id+'.webp')
+      showScene(Number(pick.value))
     })
     return group.map(([id]) => id)
   })
@@ -36,13 +35,14 @@
     sharing.dataset.blurb = title+' in PaperSky Live for Android.'
     if (update) {
       const address = new URL(location.href)
+      address.searchParams.delete('watch')
       address.searchParams.set('pair',value)
       address.hash='pair'
       history.replaceState(history.state, '', address)
       $('#pair .pair-status').textContent = title
     }
   }
-  selectPair(combinations.includes(requestedPair) ? requestedPair : '4-3', false)
+  selectPair(combinations.includes(requestedPair) ? requestedPair : '30-23', false)
   const selected = () => picks.map(pick => pick.value).join('-')
   for (const pick of picks) pick.addEventListener('change', () => {
     upcoming = []
